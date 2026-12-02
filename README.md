@@ -31,3 +31,17 @@ GitHub 公开仓库只包含 `docs/`、`firmware/`、`scripts/`、`logs/`、`REA
 ## 复现说明
 
 脚本多为在 WSL Ubuntu-24.04 下运行，构建源码树位于 `/root/gt5pro-build/refs/`，工具链 `adb`/`fastboot` 在 `/usr/local/bin/`。真机跑机流程见 `docs/README-修复总览.md` 第 1 节与 `logs/final-run.delivery.nospoof.log`。
+
+## 发布状态（2026-12-03 01:55）
+
+本地归档与 Git 仓库已就绪：commit `71126a24c649515e8d05be56b40167c715fd904b`，分支 `master`，工作区干净，共 339 个受控文件（payload 已排除）。
+
+GitHub 连接器已连接，但其工具未注入本次会话的工具索引，重新授权后仍无法调用；因此远端仓库创建与推送尚未完成。待 GitHub 工具可用后，使用以下命令发布（仓库名 `gt5pro-ios165-ramboot-archive`，公开）：
+
+```bash
+cd /mnt/c/gt5boot/archive
+git remote add origin https://github.com/<YOUR_USER>/gt5pro-ios165-ramboot-archive.git
+git push -u origin master
+```
+
+推送前请确认 `.gitignore` 中 `payload/` 仍生效（`git ls-files | grep "^payload/"` 应为空）。
