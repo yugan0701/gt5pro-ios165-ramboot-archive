@@ -1,0 +1,29 @@
+[01:24:27] === FINAL DELIVERY validation (D22AP/iPhone10,3 no spoof, adsp=1 battmgr=2, ca_vbl=1 fb_gpu=1) ===
+[01:24:30] product=product: xnuloader
+[01:24:30] --- xnuloader detected, reset chain -> Android -> standard fastboot ---
+Rebooting                                          OKAY [  0.000s]
+Finished. Total time: 0.001s
+[01:24:54] --- ANDROID_GROUND_TRUTH level=74 ---
+[01:25:06] product=product: pineapple
+2a1e89ddd20e3f45fb7b96267b85d657b9d2d83217d7e043f2132b19bde536b9  /mnt/c/gt5boot/boot.img
+52a2818e7676f575f000c476113d01ad58413194b6015f2ac3d1d2a3a6b7a7ce  /mnt/c/gt5boot/run-payload.battmgr.a9.bin
+Sending 'boot.img' (2224 KB)                       OKAY [  0.050s]
+Booting                                            OKAY [  0.333s]
+Finished. Total time: 0.390s
+< waiting for any device >
+OKAY [  0.000s]
+Finished. Total time: 0.000s
+Sending 'C:\gt5boot\system.apfs.a2d' (2464800 KB)  OKAY [ 77.040s]
+Finished. Total time: 77.045s
+Sending 'C:\gt5boot\run-payload.battmgr.a9.bin' (53992 KB) OKAY [  1.682s]
+Finished. Total time: 1.686s
+OKAY [  0.000s]
+Finished. Total time: 0.001s
+[01:26:40] --- sleep 200s ---
+result: returned 344982 0
+Finished. Total time: 0.001s
+Uploading 'C:\gt5boot\final-join.delivery.nospoof.log' OKAY [  0.015s]
+Finished. Total time: 0.015s
+[01:30:01] FINAL LOG PATH=/mnt/c/gt5boot/final-join.delivery.nospoof.log
+[01:30:01] FINAL LOG SIZE=347851
+[01:30:01] === DONE ===

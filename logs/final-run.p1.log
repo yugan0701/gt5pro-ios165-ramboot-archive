@@ -1,0 +1,30 @@
+[00:28:22] === P1 apps-SMMU takeover (D64AP/iPhone14,3, adsp=1 battmgr=2 smmutakeover=1) ===
+[00:28:25] product=product: xnuloader
+Rebooting                                          OKAY [  0.000s]
+Finished. Total time: 0.000s
+[00:29:01] product=product: pineapple
+f905a7e16699a4789dfa6542ee053d41486edec14d498d8b6c70733bbbbc76b1  /mnt/c/gt5boot/boot.img
+7179fe78c5995db573094c96cde1934bfc2ad5dcc1ec5fa7cc2c96aa5c226b10  /mnt/c/gt5boot/run-payload.p1smmu.bin
+Sending 'boot.img' (2224 KB)                       OKAY [  0.050s]
+Booting                                            OKAY [  0.334s]
+Finished. Total time: 0.389s
+< waiting for any device >
+OKAY [  0.000s]
+Finished. Total time: 0.000s
+Sending 'C:\gt5boot\system.apfs.a2d' (2464800 KB)  OKAY [ 76.992s]
+Finished. Total time: 76.995s
+Sending 'C:\gt5boot\run-payload.p1smmu.bin' (53992 KB) OKAY [  1.687s]
+Finished. Total time: 1.692s
+OKAY [  0.000s]
+Finished. Total time: 0.000s
+[00:30:35] --- sleep 200s ---
+[00:33:54] === post-run state ===
+[00:33:54] ADB_STATE=error: no devices/emulators found
+[00:33:54] FB_DEVICES=xnuloader	 fastboot;
+result: returned 1082186 0
+Finished. Total time: 0.000s
+Uploading 'C:\gt5boot\final-join.p1.log'           OKAY [  0.029s]
+Finished. Total time: 0.030s
+[00:33:54] FINAL LOG PATH=/mnt/c/gt5boot/final-join.p1.log
+[00:33:55] FINAL LOG SIZE=1088072
+[00:33:55] === DONE ===

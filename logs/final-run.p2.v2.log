@@ -1,0 +1,30 @@
+[00:47:53] === P2 D320 graph probe (D64AP/iPhone14,3, adsp=1 battmgr=2 smmutakeover=1 graphp2=1) ===
+[00:47:56] product=product: xnuloader
+Rebooting                                          OKAY [  0.000s]
+Finished. Total time: 0.000s
+[00:48:33] product=product: pineapple
+f905a7e16699a4789dfa6542ee053d41486edec14d498d8b6c70733bbbbc76b1  /mnt/c/gt5boot/boot.img
+9298316c578dc00b3515f81c04576b357ee89756ce71f03d35bc03220f32470f  /mnt/c/gt5boot/run-payload.p2graph.bin
+Sending 'boot.img' (2224 KB)                       OKAY [  0.049s]
+Booting                                            OKAY [  0.334s]
+Finished. Total time: 0.391s
+< waiting for any device >
+OKAY [  0.000s]
+Finished. Total time: 0.000s
+Sending 'C:\gt5boot\system.apfs.a2d' (2464800 KB)  OKAY [ 77.845s]
+Finished. Total time: 77.850s
+Sending 'C:\gt5boot\run-payload.p2graph.bin' (54008 KB) OKAY [  1.669s]
+Finished. Total time: 1.678s
+OKAY [  0.000s]
+Finished. Total time: 0.000s
+[00:50:09] --- sleep 210s ---
+[00:53:37] === post-run state ===
+[00:53:38] ADB_STATE=error: no devices/emulators found
+[00:53:38] FB_DEVICES=xnuloader	 fastboot;
+result: returned 987947 0
+Finished. Total time: 0.000s
+Uploading 'C:\gt5boot\final-join.p2.log'           OKAY [  0.025s]
+Finished. Total time: 0.025s
+[00:53:38] FINAL LOG PATH=/mnt/c/gt5boot/final-join.p2.log
+[00:53:38] FINAL LOG SIZE=993841
+[00:53:38] === DONE ===

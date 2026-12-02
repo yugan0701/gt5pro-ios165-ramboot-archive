@@ -1,0 +1,25 @@
+[13:10:45] === FINAL DELIVERY battmgr validation (D64AP/iPhone14,3 boot, adsp=1 battmgr=2) ===
+[13:10:51] --- ANDROID_GROUND_TRUTH level=78 ---
+[13:11:03] product=product: pineapple
+f905a7e16699a4789dfa6542ee053d41486edec14d498d8b6c70733bbbbc76b1  /mnt/c/gt5boot/boot.img
+52a2818e7676f575f000c476113d01ad58413194b6015f2ac3d1d2a3a6b7a7ce  /mnt/c/gt5boot/run-payload.battmgr.a9.bin
+Sending 'boot.img' (2224 KB)                       OKAY [  0.050s]
+Booting                                            OKAY [  0.331s]
+Finished. Total time: 0.385s
+< waiting for any device >
+OKAY [  0.000s]
+Finished. Total time: 0.000s
+Sending 'C:\gt5boot\system.apfs.a2d' (2464800 KB)  OKAY [ 77.359s]
+Finished. Total time: 77.362s
+Sending 'C:\gt5boot\run-payload.battmgr.a9.bin' (53992 KB) OKAY [  1.694s]
+Finished. Total time: 1.699s
+OKAY [  0.000s]
+Finished. Total time: 0.001s
+[13:12:37] --- sleep 200s ---
+result: returned 1276788 0
+Finished. Total time: 0.000s
+Uploading 'C:\gt5boot\final-join.delivery.iphone143.log' OKAY [  0.035s]
+Finished. Total time: 0.035s
+[13:15:58] FINAL LOG PATH=/mnt/c/gt5boot/final-join.delivery.iphone143.log
+[13:15:58] FINAL LOG SIZE=1282659
+[13:15:58] === DONE ===

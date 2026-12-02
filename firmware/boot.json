@@ -1,0 +1,18 @@
+{
+  "device": "OnePlus Ace 5 PKG110 / giulia",
+  "stage": "kernel",
+  "kernel_execution": true,
+  "allowed_partition_write": [
+    "logdump"
+  ],
+  "loader_sha256": "f9510d51b6d9316a46eda046813148c07aef490cb256f67718cf66635bd4c425",
+  "payload_sha256": "c4d0516c4da37d3770295b23cea90f6d4ac70cbfd752b6f9ec05077b5e856fc9",
+  "mu_commit": "42fe563791e51bf5500c2e470ed294ca0c94b97c",
+  "fd_base": "0xa7100000",
+  "fd_size": 3145728,
+  "payload_base": "0xa8000000",
+  "dtb_sha256": "a18ab56690c79cc7d579935871c6e66ed1ae87c3ca751410889bb2897a335ae0",
+  "image_bytes": 2277376,
+  "sha256": "ac6ca8487e2c1e8a70df876bd07bc622a3c912a634fadd4645ad482501b6a4a5",
+  "header_version": 4
+}

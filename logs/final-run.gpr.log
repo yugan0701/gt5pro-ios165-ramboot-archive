@@ -1,0 +1,24 @@
+[13:43:25] === GPR probe run (D64AP/iPhone14,3 boot, adsp=1 battmgr=2 gpr=1) ===
+[13:43:43] product=product: pineapple
+f905a7e16699a4789dfa6542ee053d41486edec14d498d8b6c70733bbbbc76b1  /mnt/c/gt5boot/boot.img
+fdfe366018c7d23d84ad50e453730f09fe0dfc322860ceaf212131e8a552e3c0  /mnt/c/gt5boot/run-payload.gpr.bin
+Sending 'boot.img' (2224 KB)                       OKAY [  0.050s]
+Booting                                            OKAY [  0.332s]
+Finished. Total time: 0.386s
+< waiting for any device >
+OKAY [  0.000s]
+Finished. Total time: 0.000s
+Sending 'C:\gt5boot\system.apfs.a2d' (2464800 KB)  OKAY [ 77.197s]
+Finished. Total time: 77.200s
+Sending 'C:\gt5boot\run-payload.gpr.bin' (54136 KB) OKAY [  1.687s]
+Finished. Total time: 1.690s
+OKAY [  0.000s]
+Finished. Total time: 0.000s
+[13:45:17] --- sleep 200s ---
+result: returned 1095819 0
+Finished. Total time: 0.000s
+Uploading 'C:\gt5boot\final-join.gpr.log'          OKAY [  0.029s]
+Finished. Total time: 0.030s
+[13:48:37] FINAL LOG PATH=/mnt/c/gt5boot/final-join.gpr.log
+[13:48:37] FINAL LOG SIZE=1101696
+[13:48:37] === DONE ===

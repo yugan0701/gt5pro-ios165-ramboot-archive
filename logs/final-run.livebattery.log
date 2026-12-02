@@ -1,0 +1,28 @@
+[04:37:25] === live-battery validation (fuel gauge polled live, delivered identity) ===
+[04:37:26] product=product: xnuloader
+[04:37:26] --- xnuloader detected, reset chain -> Android -> standard fastboot ---
+Rebooting                                          OKAY [  0.000s]
+Finished. Total time: 0.001s
+[04:38:01] product=product: pineapple
+546a54ab96c7959cc75cb7679bcb7083146e9318cbfa5f09b54abf35d6ef3899  /mnt/c/gt5boot/boot.img
+e5e1a1b7b6098a6ce8c8547efda55f26cd00cf4c66dc013e5e9ba6784c9d12d6  /mnt/c/gt5boot/run-payload.display.final.bin
+Sending 'boot.img' (2224 KB)                       OKAY [  0.050s]
+Booting                                            OKAY [  0.334s]
+Finished. Total time: 0.387s
+< waiting for any device >
+OKAY [  0.000s]
+Finished. Total time: 0.000s
+Sending 'C:\gt5boot\system.apfs' (2433816 KB)      OKAY [ 76.374s]
+Finished. Total time: 76.377s
+Sending 'C:\gt5boot\run-payload.display.final.bin' (53992 KB) OKAY [  1.689s]
+Finished. Total time: 1.692s
+OKAY [  0.000s]
+Finished. Total time: 0.000s
+[04:39:34] --- sleep 200s ---
+result: returned 1301738 0
+Finished. Total time: 0.000s
+Uploading 'C:\gt5boot\final-join.livebattery.log'  OKAY [  0.031s]
+Finished. Total time: 0.031s
+[04:42:54] FINAL LOG PATH=/mnt/c/gt5boot/final-join.livebattery.log
+[04:42:54] FINAL LOG SIZE=1307056
+[04:42:54] === DONE ===

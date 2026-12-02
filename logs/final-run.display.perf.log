@@ -1,0 +1,25 @@
+[12:47:36] === display perf validation (fb_gpu=1 fbscale=2 fb_threads=6) ===
+[12:47:42] --- android detected, rebooting to standard fastboot ---
+[12:47:54] product=product: pineapple
+2a1e89ddd20e3f45fb7b96267b85d657b9d2d83217d7e043f2132b19bde536b9  /mnt/c/gt5boot/boot.img
+8753e2633e0c959a756c2ef8ac9969941e6bf9e4ceb8847a54b414ffc173e93a  /mnt/c/gt5boot/run-payload.display.perf.bin
+Sending 'boot.img' (2224 KB)                       OKAY [  0.050s]
+Booting                                            OKAY [  0.332s]
+Finished. Total time: 0.386s
+< waiting for any device >
+OKAY [  0.000s]
+Finished. Total time: 0.000s
+Sending 'C:\gt5boot\system.apfs' (2433816 KB)      OKAY [ 76.046s]
+Finished. Total time: 76.049s
+Sending 'C:\gt5boot\run-payload.display.perf.bin' (53992 KB) OKAY [  1.684s]
+Finished. Total time: 1.687s
+OKAY [  0.000s]
+Finished. Total time: 0.000s
+[12:49:27] --- sleep 200s ---
+result: returned 1103510 0
+Finished. Total time: 0.000s
+Uploading 'C:\gt5boot\final-join.display.perf.log' OKAY [  0.031s]
+Finished. Total time: 0.031s
+[12:52:47] FINAL LOG PATH=/mnt/c/gt5boot/final-join.display.perf.log
+[12:52:47] FINAL LOG SIZE=1108219
+[12:52:47] === DONE ===

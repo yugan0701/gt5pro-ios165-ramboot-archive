@@ -1,0 +1,25 @@
+[12:56:05] === battmgr/ADSP recovery validation (adsp=1 battmgr=2, full firmware) ===
+[12:56:06] --- ANDROID_GROUND_TRUTH level=81 powered=powered: ---
+[12:56:17] product=product: pineapple
+f905a7e16699a4789dfa6542ee053d41486edec14d498d8b6c70733bbbbc76b1  /mnt/c/gt5boot/boot.img
+52a2818e7676f575f000c476113d01ad58413194b6015f2ac3d1d2a3a6b7a7ce  /mnt/c/gt5boot/run-payload.battmgr.bin
+Sending 'boot.img' (2224 KB)                       OKAY [  0.049s]
+Booting                                            OKAY [  0.333s]
+Finished. Total time: 0.387s
+< waiting for any device >
+OKAY [  0.000s]
+Finished. Total time: 0.000s
+Sending 'C:\gt5boot\system.apfs.a2d' (2464800 KB)  OKAY [ 76.717s]
+Finished. Total time: 76.721s
+Sending 'C:\gt5boot\run-payload.battmgr.bin' (53992 KB) OKAY [  1.680s]
+Finished. Total time: 1.682s
+OKAY [  0.000s]
+Finished. Total time: 0.000s
+[12:57:51] --- sleep 200s ---
+result: returned 983573 0
+Finished. Total time: 0.000s
+Uploading 'C:\gt5boot\final-join.battmgr.log'      OKAY [  0.024s]
+Finished. Total time: 0.024s
+[13:01:11] FINAL LOG PATH=/mnt/c/gt5boot/final-join.battmgr.log
+[13:01:11] FINAL LOG SIZE=989442
+[13:01:11] === DONE ===

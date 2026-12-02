@@ -1,0 +1,28 @@
+[13:22:06] === SPEAKER validation (D64AP/iPhone14,3 boot, adsp=1 battmgr=2, mediaserverd) ===
+[13:22:09] product=product: xnuloader
+[13:22:09] --- xnuloader detected, reset chain -> Android -> standard fastboot ---
+Rebooting                                          OKAY [  0.001s]
+Finished. Total time: 0.001s
+[13:22:46] product=product: pineapple
+f905a7e16699a4789dfa6542ee053d41486edec14d498d8b6c70733bbbbc76b1  /mnt/c/gt5boot/boot.img
+ae3d2ac644bf6af7858f428da7939b01cd17d0edaa1a651aacc39e116a394ca3  /mnt/c/gt5boot/run-payload.battmgr.speaker.bin
+Sending 'boot.img' (2224 KB)                       OKAY [  0.050s]
+Booting                                            OKAY [  0.334s]
+Finished. Total time: 0.388s
+< waiting for any device >
+OKAY [  0.000s]
+Finished. Total time: 0.000s
+Sending 'C:\gt5boot\system.apfs.a2d' (2464800 KB)  OKAY [ 77.078s]
+Finished. Total time: 77.081s
+Sending 'C:\gt5boot\run-payload.battmgr.speaker.bin' (54136 KB) OKAY [  1.688s]
+Finished. Total time: 1.691s
+OKAY [  0.000s]
+Finished. Total time: 0.000s
+[13:24:20] --- sleep 200s ---
+result: returned 1109900 0
+Finished. Total time: 0.000s
+Uploading 'C:\gt5boot\final-join.speaker.log'      OKAY [  0.030s]
+Finished. Total time: 0.030s
+[13:27:40] FINAL LOG PATH=/mnt/c/gt5boot/final-join.speaker.log
+[13:27:40] FINAL LOG SIZE=1115771
+[13:27:40] === DONE ===

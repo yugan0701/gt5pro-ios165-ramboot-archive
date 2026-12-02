@@ -1,0 +1,29 @@
+[13:27:52] === Phase1 iPhone14,3 identity spoof validation (fb_hz=120) ===
+[13:27:55] product=product: xnuloader
+[13:27:55] --- xnuloader detected, reset chain -> Android -> standard fastboot ---
+Rebooting                                          OKAY [  0.000s]
+Finished. Total time: 0.001s
+[13:28:30] product=product: pineapple
+f905a7e16699a4789dfa6542ee053d41486edec14d498d8b6c70733bbbbc76b1  /mnt/c/gt5boot/boot.img
+c7fce4f31e28f53db00681dece9175ebb14c56e34d9e517474d1eb1ad65c79d1  /mnt/c/gt5boot/run-payload.identity.iphone143.bin
+[13:28:31] --- boot boot.img (iPhone14,3 identity) ---
+Sending 'boot.img' (2224 KB)                       OKAY [  0.050s]
+Booting                                            OKAY [  0.332s]
+Finished. Total time: 0.388s
+< waiting for any device >
+OKAY [  0.001s]
+Finished. Total time: 0.001s
+Sending 'C:\gt5boot\system.apfs' (2433816 KB)      OKAY [ 76.012s]
+Finished. Total time: 76.016s
+Sending 'C:\gt5boot\run-payload.identity.iphone143.bin' (53992 KB) OKAY [  1.684s]
+Finished. Total time: 1.688s
+OKAY [  0.000s]
+Finished. Total time: 0.000s
+[13:30:03] --- sleep 200s ---
+result: returned 1081536 0
+Finished. Total time: 0.000s
+Uploading 'C:\gt5boot\final-join.identity.iphone143.log' OKAY [  0.029s]
+Finished. Total time: 0.029s
+[13:33:23] FINAL LOG PATH=/mnt/c/gt5boot/final-join.identity.iphone143.log
+[13:33:23] FINAL LOG SIZE=1086588
+[13:33:23] === DONE ===

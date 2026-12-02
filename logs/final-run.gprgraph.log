@@ -1,0 +1,18 @@
+[15:10:26] === GPR graph probe run (D64AP/iPhone14,3 boot, adsp=1 battmgr=2 gpr=2) ===
+[15:10:44] product=product: pineapple
+f905a7e16699a4789dfa6542ee053d41486edec14d498d8b6c70733bbbbc76b1  /mnt/c/gt5boot/boot.img
+9fbbfe234d2e3848080ad9ec1d2c571153ebbab7ccc2c7382e7777a8b56bed5d  /mnt/c/gt5boot/run-payload.gprgraph.bin
+Sending 'boot.img' (2224 KB)                       OKAY [  0.050s]
+Booting                                            OKAY [  0.332s]
+Finished. Total time: 0.386s
+< waiting for any device >
+OKAY [  0.000s]
+Finished. Total time: 0.000s
+Sending 'C:\gt5boot\system.apfs.a2d' (2464800 KB)  OKAY [ 77.084s]
+Finished. Total time: 77.088s
+Sending 'C:\gt5boot\run-payload.gprgraph.bin' (53992 KB) OKAY [  1.683s]
+Finished. Total time: 1.686s
+OKAY [  0.000s]
+Finished. Total time: 0.000s
+[15:12:18] --- sleep 200s ---
+< waiting for any device >

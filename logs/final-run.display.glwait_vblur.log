@@ -1,0 +1,21 @@
+[15:00:30] === glwait+vblur diagnostic (delivery + glwait=1 + vblur=0) ===
+[15:00:30] --- starting adb server (generous timeout) ---
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+[15:00:40] --- adb device, rebooting to bootloader ---
+[15:00:52] product=product: pineapple (ready)
+2a1e89ddd20e3f45fb7b96267b85d657b9d2d83217d7e043f2132b19bde536b9  /mnt/c/gt5boot/boot.img.bak.identity.1796102763
+4b01e141ce20f019514a8ebb4b88b8bf47b71db05441fe7cba283eebca5f3d92  /mnt/c/gt5boot/run-payload.display.glwait_vblur.bin
+Sending 'boot.img' (2224 KB)                       OKAY [  0.049s]
+Booting                                            OKAY [  0.334s]
+Finished. Total time: 0.387s
+< waiting for any device >
+OKAY [  0.000s]
+Finished. Total time: 0.000s
+Sending 'C:\gt5boot\system.apfs' (2433816 KB)      OKAY [ 76.173s]
+Finished. Total time: 76.176s
+Sending 'C:\gt5boot\run-payload.display.glwait_vblur.bin' (53992 KB) OKAY [  1.687s]
+Finished. Total time: 1.690s
+OKAY [  0.000s]
+Finished. Total time: 0.000s
+[15:02:25] --- sleep 200s ---

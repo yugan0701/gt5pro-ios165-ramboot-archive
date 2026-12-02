@@ -1,0 +1,25 @@
+[13:01:35] === display B hz120 validation (base display.final, fb_hz=120) ===
+[13:01:41] --- android detected, rebooting to standard fastboot ---
+[13:01:54] product=product: pineapple
+2a1e89ddd20e3f45fb7b96267b85d657b9d2d83217d7e043f2132b19bde536b9  /mnt/c/gt5boot/boot.img
+618edb455fad8828d7018a574a368329d1e5f9e351b57bf99eb3920c815d1c86  /mnt/c/gt5boot/run-payload.display.b.hz120.bin
+Sending 'boot.img' (2224 KB)                       OKAY [  0.049s]
+Booting                                            OKAY [  0.333s]
+Finished. Total time: 0.388s
+< waiting for any device >
+OKAY [  0.000s]
+Finished. Total time: 0.000s
+Sending 'C:\gt5boot\system.apfs' (2433816 KB)      OKAY [ 75.895s]
+Finished. Total time: 75.897s
+Sending 'C:\gt5boot\run-payload.display.b.hz120.bin' (53992 KB) OKAY [  1.685s]
+Finished. Total time: 1.690s
+OKAY [  0.000s]
+Finished. Total time: 0.000s
+[13:03:26] --- sleep 200s ---
+result: returned 1245800 0
+Finished. Total time: 0.000s
+Uploading 'C:\gt5boot\final-join.display.b.hz120.log' OKAY [  0.035s]
+Finished. Total time: 0.035s
+[13:06:47] FINAL LOG PATH=/mnt/c/gt5boot/final-join.display.b.hz120.log
+[13:06:47] FINAL LOG SIZE=1250852
+[13:06:47] === DONE ===

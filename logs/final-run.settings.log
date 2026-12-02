@@ -1,0 +1,31 @@
+[03:49:09] === Settings switches validation ===
+xnuloader	 fastboot
+[03:49:09] product=product: xnuloader
+[03:49:09] --- reset chain: xnuloader -> Android -> standard fastboot ---
+Rebooting                                          OKAY [  0.000s]
+Finished. Total time: 0.001s
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+[03:49:47] product after reset=product: pineapple
+196ec6a38462cb1e42fc69454aa440130bc1dd826a5f36f952466fb3eb0adbee  /mnt/c/gt5boot/run-payload.settings.bin
+399a07b2208a00aa0d4336079fa2e99b6cd52e958bb4b6032711ec109901fdda  /mnt/c/gt5boot/system.apfs
+Sending 'boot.img' (2224 KB)                       OKAY [  0.050s]
+Booting                                            OKAY [  0.332s]
+Finished. Total time: 0.386s
+< waiting for any device >
+OKAY [  0.000s]
+Finished. Total time: 0.000s
+Sending 'C:\gt5boot\system.apfs' (2433816 KB)      OKAY [ 76.071s]
+Finished. Total time: 76.075s
+Sending 'C:\gt5boot\run-payload.settings.bin' (57508 KB) OKAY [  1.806s]
+Finished. Total time: 1.811s
+OKAY [  0.000s]
+Finished. Total time: 0.000s
+[03:51:51] --- sleep 200s ---
+result: returned 1441823 0
+Finished. Total time: 0.000s
+Uploading 'C:\gt5boot\final-join.settings.log'     OKAY [  0.036s]
+Finished. Total time: 0.036s
+[03:55:11] FINAL LOG PATH=/mnt/c/gt5boot/final-join.settings.log
+[03:55:12] FINAL LOG SIZE=1447634
+[03:55:12] === DONE ===

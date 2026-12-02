@@ -1,0 +1,25 @@
+[12:31:27] === display final validation (fb_hz=144, giulia_bl=1) ===
+[12:31:32] --- android detected, rebooting to standard fastboot ---
+[12:31:45] product=product: pineapple
+2a1e89ddd20e3f45fb7b96267b85d657b9d2d83217d7e043f2132b19bde536b9  /mnt/c/gt5boot/boot.img
+e3c9f0baaa2ec48073e3b41ce0e14fb7dcc12dc7acd356a0ac898da98ca473a0  /mnt/c/gt5boot/run-payload.display.final.bin
+Sending 'boot.img' (2224 KB)                       OKAY [  0.050s]
+Booting                                            OKAY [  0.333s]
+Finished. Total time: 0.387s
+< waiting for any device >
+OKAY [  0.000s]
+Finished. Total time: 0.000s
+Sending 'C:\gt5boot\system.apfs' (2433816 KB)      OKAY [ 75.893s]
+Finished. Total time: 75.896s
+Sending 'C:\gt5boot\run-payload.display.final.bin' (53992 KB) OKAY [  1.685s]
+Finished. Total time: 1.689s
+OKAY [  0.000s]
+Finished. Total time: 0.000s
+[12:33:18] --- sleep 200s ---
+result: returned 1366272 0
+Finished. Total time: 0.000s
+Uploading 'C:\gt5boot\final-join.display.final.log' OKAY [  0.036s]
+Finished. Total time: 0.036s
+[12:36:38] FINAL LOG PATH=/mnt/c/gt5boot/final-join.display.final.log
+[12:36:38] FINAL LOG SIZE=1370949
+[12:36:38] === DONE ===

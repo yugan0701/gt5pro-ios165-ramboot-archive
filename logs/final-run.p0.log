@@ -1,0 +1,24 @@
+[15:34:54] === P0 read-only SMMU diagnostic (D64AP/iPhone14,3, adsp=1 battmgr=2 smmudiag=1) ===
+[15:35:12] product=product: pineapple
+f905a7e16699a4789dfa6542ee053d41486edec14d498d8b6c70733bbbbc76b1  /mnt/c/gt5boot/boot.img
+1c4a6ccbe1eeb56181cf4519d626bd041f8374e869e442150a1c967eebca26e5  /mnt/c/gt5boot/run-payload.p0smmu.bin
+Sending 'boot.img' (2224 KB)                       OKAY [  0.049s]
+Booting                                            OKAY [  0.332s]
+Finished. Total time: 0.386s
+< waiting for any device >
+OKAY [  0.000s]
+Finished. Total time: 0.000s
+Sending 'C:\gt5boot\system.apfs.a2d' (2464800 KB)  OKAY [ 77.041s]
+Finished. Total time: 77.045s
+Sending 'C:\gt5boot\run-payload.p0smmu.bin' (53992 KB) OKAY [  1.685s]
+Finished. Total time: 1.689s
+OKAY [  0.000s]
+Finished. Total time: 0.000s
+[15:36:45] --- sleep 200s ---
+result: returned 988977 0
+Finished. Total time: 0.000s
+Uploading 'C:\gt5boot\final-join.p0.log'           OKAY [  0.028s]
+Finished. Total time: 0.028s
+[15:40:06] FINAL LOG PATH=/mnt/c/gt5boot/final-join.p0.log
+[15:40:06] FINAL LOG SIZE=994857
+[15:40:06] === DONE ===

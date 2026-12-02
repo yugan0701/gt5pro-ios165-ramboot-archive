@@ -1,0 +1,32 @@
+[16:16:41] === fb_clear diagnostic (full panel clear before each frame, fb_gpu=0) ===
+[16:16:41] --- starting adb server (generous timeout) ---
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+[16:16:44] --- xnuloader, rebooting toward Android ---
+Rebooting                                          OKAY [  0.000s]
+Finished. Total time: 0.001s
+[16:17:00] [2] waiting for enumeration (adb=none fb=none)
+[16:17:07] --- adb device, rebooting to bootloader ---
+[16:17:20] product=product: pineapple (ready)
+2a1e89ddd20e3f45fb7b96267b85d657b9d2d83217d7e043f2132b19bde536b9  /mnt/c/gt5boot/boot.img.bak.identity.1796102763
+c4d04547df0847dc2b723b506896e066e1eb617c223e43d4e388d53445c6988e  /mnt/c/gt5boot/run-payload.cpufb.bin
+Sending 'boot.img' (2224 KB)                       OKAY [  0.050s]
+Booting                                            OKAY [  0.331s]
+Finished. Total time: 0.387s
+< waiting for any device >
+OKAY [  0.000s]
+Finished. Total time: 0.000s
+Sending 'C:\gt5boot\system.apfs' (2433816 KB)      OKAY [ 76.204s]
+Finished. Total time: 76.208s
+Sending 'C:\gt5boot\run-payload.cpufb.bin' (53992 KB) OKAY [  1.689s]
+Finished. Total time: 1.693s
+OKAY [  0.000s]
+Finished. Total time: 0.000s
+[16:18:53] --- sleep 200s ---
+result: returned 1034018 0
+Finished. Total time: 0.001s
+Uploading 'C:\gt5boot\final-join.display.cpufb.log' OKAY [  0.028s]
+Finished. Total time: 0.029s
+[16:22:13] FINAL LOG PATH=/mnt/c/gt5boot/final-join.display.cpufb.log
+[16:22:13] FINAL LOG SIZE=1038713
+[16:22:13] === DONE ===

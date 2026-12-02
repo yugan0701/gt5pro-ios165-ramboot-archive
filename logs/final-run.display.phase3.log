@@ -1,0 +1,25 @@
+[13:52:32] === Phase 3 validation (fb_hz=144, ca_vbl=1) ===
+[13:52:35] product=product: pineapple
+[13:52:35] product=product: pineapple
+2a1e89ddd20e3f45fb7b96267b85d657b9d2d83217d7e043f2132b19bde536b9  /mnt/c/gt5boot/boot.img.bak.identity.1796102763
+a19a2bc56f8039b3075973c1a6a5e8ac847580014e03c6a9ac334c68f7483fa5  /mnt/c/gt5boot/run-payload.display.phase3.bin
+Sending 'boot.img' (2224 KB)                       OKAY [  0.050s]
+Booting                                            OKAY [  0.331s]
+Finished. Total time: 0.388s
+< waiting for any device >
+OKAY [  0.001s]
+Finished. Total time: 0.001s
+Sending 'C:\gt5boot\system.apfs' (2433816 KB)      OKAY [ 76.191s]
+Finished. Total time: 76.195s
+Sending 'C:\gt5boot\run-payload.display.phase3.bin' (53992 KB) OKAY [  1.683s]
+Finished. Total time: 1.686s
+OKAY [  0.000s]
+Finished. Total time: 0.000s
+[13:54:08] --- sleep 200s ---
+result: returned 1196657 0
+Finished. Total time: 0.000s
+Uploading 'C:\gt5boot\final-join.display.phase3.log' OKAY [  0.032s]
+Finished. Total time: 0.032s
+[13:57:28] FINAL LOG PATH=/mnt/c/gt5boot/final-join.display.phase3.log
+[13:57:28] FINAL LOG SIZE=1201343
+[13:57:28] === DONE ===

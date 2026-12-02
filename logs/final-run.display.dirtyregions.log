@@ -1,0 +1,27 @@
+[16:09:38] === fb_clear diagnostic (full panel clear before each frame, CA_DISABLE_DIRTY_REGIONS=1) ===
+[16:09:38] --- starting adb server (generous timeout) ---
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+[16:09:41] product=product: pineapple (ready)
+2a1e89ddd20e3f45fb7b96267b85d657b9d2d83217d7e043f2132b19bde536b9  /mnt/c/gt5boot/boot.img.bak.identity.1796102763
+f7d0cf1beb588ce48cb3dc585cbfd67fc477a12a2b46a25e33a566e5402f3d9a  /mnt/c/gt5boot/run-payload.dirtyregions.bin
+Sending 'boot.img' (2224 KB)                       OKAY [  0.050s]
+Booting                                            OKAY [  0.333s]
+Finished. Total time: 0.389s
+< waiting for any device >
+OKAY [  0.000s]
+Finished. Total time: 0.000s
+Sending 'C:\gt5boot\system.apfs' (2433816 KB)      OKAY [ 76.168s]
+Finished. Total time: 76.171s
+Sending 'C:\gt5boot\run-payload.dirtyregions.bin' (53992 KB) OKAY [  1.688s]
+Finished. Total time: 1.693s
+OKAY [  0.000s]
+Finished. Total time: 0.000s
+[16:11:14] --- sleep 200s ---
+result: returned 1210456 0
+Finished. Total time: 0.001s
+Uploading 'C:\gt5boot\final-join.display.dirtyregions.log' OKAY [  0.036s]
+Finished. Total time: 0.037s
+[16:14:34] FINAL LOG PATH=/mnt/c/gt5boot/final-join.display.dirtyregions.log
+[16:14:34] FINAL LOG SIZE=1215559
+[16:14:34] === DONE ===

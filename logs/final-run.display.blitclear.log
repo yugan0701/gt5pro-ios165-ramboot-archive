@@ -1,0 +1,33 @@
+[15:55:26] === fb_clear diagnostic (full panel clear before each frame, fb_clear=3) ===
+[15:55:26] --- starting adb server (generous timeout) ---
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+[15:55:29] --- xnuloader, rebooting toward Android ---
+Rebooting                                          OKAY [  0.000s]
+Finished. Total time: 0.001s
+[15:55:45] [2] waiting for enumeration (adb=none fb=none)
+[15:55:53] --- adb device, rebooting to bootloader ---
+[15:56:05] [4] waiting for enumeration (adb=none fb=none)
+[15:56:08] product=product: pineapple (ready)
+2a1e89ddd20e3f45fb7b96267b85d657b9d2d83217d7e043f2132b19bde536b9  /mnt/c/gt5boot/boot.img.bak.identity.1796102763
+4c43a13c906f69b505a931c99070f188e0091df59b6c0c399dfc85c706c95aa2  /mnt/c/gt5boot/run-payload.display.blitclear.bin
+Sending 'boot.img' (2224 KB)                       OKAY [  0.050s]
+Booting                                            OKAY [  0.333s]
+Finished. Total time: 0.389s
+< waiting for any device >
+OKAY [  0.000s]
+Finished. Total time: 0.000s
+Sending 'C:\gt5boot\system.apfs' (2433816 KB)      OKAY [ 76.107s]
+Finished. Total time: 76.110s
+Sending 'C:\gt5boot\run-payload.display.blitclear.bin' (54132 KB) OKAY [  1.686s]
+Finished. Total time: 1.689s
+OKAY [  0.000s]
+Finished. Total time: 0.000s
+[15:57:41] --- sleep 200s ---
+result: returned 1055781 0
+Finished. Total time: 0.000s
+Uploading 'C:\gt5boot\final-join.display.blitclear.log' OKAY [  0.029s]
+Finished. Total time: 0.029s
+[16:01:01] FINAL LOG PATH=/mnt/c/gt5boot/final-join.display.blitclear.log
+[16:01:01] FINAL LOG SIZE=1060487
+[16:01:01] === DONE ===

@@ -1,0 +1,33 @@
+[15:18:14] === eagl statefix diagnostic (K90 SM-09/SM-11 port) ===
+[15:18:14] --- starting adb server (generous timeout) ---
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+[15:18:16] --- xnuloader, rebooting toward Android ---
+Rebooting                                          OKAY [  0.001s]
+Finished. Total time: 0.001s
+[15:18:33] [2] waiting for enumeration (adb=none fb=none)
+[15:18:40] --- adb device, rebooting to bootloader ---
+[15:18:52] [4] waiting for enumeration (adb=none fb=none)
+[15:18:55] product=product: pineapple (ready)
+2a1e89ddd20e3f45fb7b96267b85d657b9d2d83217d7e043f2132b19bde536b9  /mnt/c/gt5boot/boot.img.bak.identity.1796102763
+6042b46543ca8519ca0bed38d1958311ae7a125aa24dac8cc4c7eb1b49cdd0d2  /mnt/c/gt5boot/run-payload.display.statefix.bin
+Sending 'boot.img' (2224 KB)                       OKAY [  0.050s]
+Booting                                            OKAY [  0.333s]
+Finished. Total time: 0.387s
+< waiting for any device >
+OKAY [  0.000s]
+Finished. Total time: 0.001s
+Sending 'C:\gt5boot\system.apfs' (2433816 KB)      OKAY [ 75.972s]
+Finished. Total time: 75.976s
+Sending 'C:\gt5boot\run-payload.display.statefix.bin' (54132 KB) OKAY [  1.689s]
+Finished. Total time: 1.692s
+OKAY [  0.000s]
+Finished. Total time: 0.000s
+[15:20:28] --- sleep 200s ---
+result: returned 1120448 0
+Finished. Total time: 0.000s
+Uploading 'C:\gt5boot\final-join.display.statefix.log' OKAY [  0.029s]
+Finished. Total time: 0.030s
+[15:23:48] FINAL LOG PATH=/mnt/c/gt5boot/final-join.display.statefix.log
+[15:23:48] FINAL LOG SIZE=1125143
+[15:23:48] === DONE ===

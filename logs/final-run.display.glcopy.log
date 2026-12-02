@@ -1,0 +1,25 @@
+[14:37:26] === glcopy diagnostic (delivery + glcopy=1) ===
+[14:37:29] product=product: pineapple
+[14:37:29] product=product: pineapple
+2a1e89ddd20e3f45fb7b96267b85d657b9d2d83217d7e043f2132b19bde536b9  /mnt/c/gt5boot/boot.img.bak.identity.1796102763
+2b4adaebcde7ca1a77892d86c0a00c14cb065d8f9e0df0fffd8aa1b59ebd0e52  /mnt/c/gt5boot/run-payload.display.glcopy.bin
+Sending 'boot.img' (2224 KB)                       OKAY [  0.050s]
+Booting                                            OKAY [  0.333s]
+Finished. Total time: 0.388s
+< waiting for any device >
+OKAY [  0.000s]
+Finished. Total time: 0.000s
+Sending 'C:\gt5boot\system.apfs' (2433816 KB)      OKAY [ 76.169s]
+Finished. Total time: 76.171s
+Sending 'C:\gt5boot\run-payload.display.glcopy.bin' (53992 KB) OKAY [  1.687s]
+Finished. Total time: 1.691s
+OKAY [  0.000s]
+Finished. Total time: 0.000s
+[14:39:02] --- sleep 200s ---
+result: returned 994619 0
+Finished. Total time: 0.000s
+Uploading 'C:\gt5boot\final-join.display.glcopy.log' OKAY [  0.040s]
+Finished. Total time: 0.040s
+[14:42:22] FINAL LOG PATH=/mnt/c/gt5boot/final-join.display.glcopy.log
+[14:42:23] FINAL LOG SIZE=999697
+[14:42:23] === DONE ===
