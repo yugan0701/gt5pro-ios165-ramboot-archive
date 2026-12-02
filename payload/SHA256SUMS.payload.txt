@@ -1,0 +1,5 @@
+f905a7e16699a4789dfa6542ee053d41486edec14d498d8b6c70733bbbbc76b1 *boot.img.iphone143.spoof.disabled
+dad1fc5ce89d0ad3f538099511dea7a5b5e7de571326d4ad0b286b8329a64fb6 *run-payload.battmgr.a9.bin
+dad1fc5ce89d0ad3f538099511dea7a5b5e7de571326d4ad0b286b8329a64fb6 *run-payload.battmgr.bin
+a5805564d99892e9e6c41373e19b733b04e56ba2402d70d560518844ecb31038 *run-payload.display.final.bin
+8b98509ed923ab07411d51729bf03f7c63e0dc49dfbee6994ea562ba0773998b *run-payload.display.final.gpu.bin

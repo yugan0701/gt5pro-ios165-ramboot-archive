@@ -7,11 +7,11 @@
 | 文件 | SHA256 | 说明 |
 |---|---|---|
 | `firmware/boot.img` | `2a1e89ddd20e3f45fb7b96267b85d657b9d2d83217d7e043f2132b19bde536b9` | 交付 boot，D22AP/iPhone10,3（身份伪装已移除） |
-| `payload/run-payload.battmgr.bin` | `52a2818e7676f575f000c476113d01ad58413194b6015f2ac3d1d2a3a6b7a7ce` | 交付 payload（仅本地归档，**不发布**）：`ca_vbl=1 fb_gpu=1 adsp=1 battmgr=2 fb_hz=144` |
+| `payload/run-payload.battmgr.bin` | `dad1fc5ce89d0ad3f538099511dea7a5b5e7de571326d4ad0b286b8329a64fb6` | 交付 payload（已脱敏后发布）：`ca_vbl=1 fb_gpu=1 adsp=1 battmgr=2 fb_hz=144`；原始 SHA256 `52a2818e…` 的未脱敏二进制仅存仓库外备份 |
 
 - 帧率：峰值 132fps（D22AP）；交付验证轮峰值 113fps。120fps 突破来自 boot-arg `ca_vbl=1` + `fb_gpu=1`，不依赖机型身份伪装。
 - 电量：Android 真值 ↔ battmgr property 31 ↔ iOS SOC 实时一致（双电芯，1% 精度）。
-- 身份：iPhone14,3/D64AP 伪装已核实与帧率无关并从交付移除，旧 boot 存于 `payload/boot.img.iphone143.spoof.disabled`。
+- 身份：iPhone14,3/D64AP 伪装已核实与帧率无关并从交付移除，旧 boot 存于 `payload/boot.img.iphone143.spoof.disabled`（已随归档发布）。
 - 显示 / 按键 / WiFi / 蓝牙 / CPU 调频 / 设置页 均已端到端跑机验证。
 
 ## 目录结构
@@ -20,13 +20,13 @@
 - `firmware/` — 交付 boot.img、boot.json / boot.battery.json、BootShim。
 - `scripts/` — 全部构建、补丁、跑机、诊断脚本（270 个）。
 - `logs/` — 各模块代表性验证日志 + 全部 run 记录（57 个）。
-- `payload/` — **本地留档，已在 `.gitignore` 中排除，不会发布到 GitHub**。
-- `SHA256SUMS.txt` — 发布内容的校验清单（`payload/` 除外）。
-- `SHA256SUMS.local-only.txt` — 仅本地 payload 校验清单（在 `payload/` 内，同样不发布）。
+- `payload/` — 交付与历史 payload 二进制；发布前已将内嵌的 WiFi SSID/密码替换为等长占位符（`REDACTED_SSID` / `REDACTED1`），原始未脱敏副本仅存仓库外备份。
+- `SHA256SUMS.txt` — 全部发布内容（含 `payload/`）的校验清单。
+- `payload/SHA256SUMS.payload.txt` — payload 单独校验清单（脱敏后哈希）。
 
 ## 发布范围
 
-GitHub 公开仓库只包含 `docs/`、`firmware/`、`scripts/`、`logs/`、`README.md`、`.gitignore`、`SHA256SUMS.txt`。任何 payload 二进制文件（`run-payload*.bin`、`boot.img.iphone143.spoof.disabled`）均保留在本地归档，不推送到远端。
+GitHub 公开仓库包含 `docs/`、`firmware/`、`scripts/`、`logs/`、`payload/`、`README.md`、`.gitignore`、`SHA256SUMS.txt`。`payload/` 中的二进制已做脱敏处理（等长替换 WiFi SSID/密码，文件大小不变），因此其 SHA256 与最初交付基线不同；未脱敏原件不在版本库内。
 
 ## 复现说明
 
@@ -36,7 +36,7 @@ GitHub 公开仓库只包含 `docs/`、`firmware/`、`scripts/`、`logs/`、`REA
 
 已发布到 GitHub 公开仓库：https://github.com/yugan0701/gt5pro-ios165-ramboot-archive ，分支 `master`。
 
-发布范围仅包含 `docs/`、`firmware/`、`scripts/`、`logs/`、`README.md`、`.gitignore`、`SHA256SUMS.txt`，共 339 个受控文件；`payload/` 由 `.gitignore` 排除，未发布到远端。
+发布范围为 `docs/`、`firmware/`、`scripts/`、`logs/`、`payload/`、`README.md`、`.gitignore`、`SHA256SUMS.txt`。原先被排除的 6 个 payload 文件已脱敏后加入：4 个 `run-payload*.bin` 中的 WiFi SSID/密码被替换为等长占位符，文件大小不变；未脱敏原件仅保存在仓库外备份。
 
 本地仓库已配置 `origin`，后续同步：
 
@@ -45,4 +45,4 @@ cd /mnt/c/gt5boot/archive
 git push
 ```
 
-推送前请确认 `.gitignore` 中 `payload/` 仍生效（`git ls-files | grep "^payload/"` 应为空）。
+校验：`sha256sum -c SHA256SUMS.txt`（在归档根目录执行）；`payload/` 内可单独执行 `sha256sum -c SHA256SUMS.payload.txt`。

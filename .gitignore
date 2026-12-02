@@ -1,5 +1,3 @@
-# Local-only payload binaries — never published
-payload/
 # Runtime caches
 __pycache__/
 *.pyc

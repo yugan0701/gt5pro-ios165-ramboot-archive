@@ -1,6 +1,5 @@
-66f9e8cdcef356c98231c7057bcceafd8226db260befacbfa0da2cc370686875  ./.gitignore
-43e671daed99848dc06a9a3fb2bdcf3e3cdfa616b7a42e8b4e9f3b319b6d64f2  ./README.md
-8eadf19b4d19efebf8c88f2c955ad1fe1b0dd57b2125bc6b051ab8a8c0471bd7  ./SHA256SUMS.txt.tmp
+7cbc107f0ab019f44fadd351cdb0ae6232cdd436c796c8b9802f8932434e4a6d  ./.gitignore
+1632aac4a676bdd3496ae569dda51485dd89d4b5fef4362d9adafaebc7fed8d0  ./README.md
 6cd9c5cb20c041d5d114a916ca856c23e91a898dbdffe055a845ff55159ac439  ./docs/GPU修复进度存档-20261130-1935.md
 180f2c45b39c2fcd83b29324b93d7aa3719953be0ded2bd33542fa845e32ccaa  ./docs/README-修复总览.md
 6c5ea9dda6aa693c789b718178ee8ade7d49f580b62237f93b62ee9ddce622c4  ./docs/WiFi验证报告.md
@@ -67,6 +66,12 @@ bf0d95645ef725f14e4b44cfd1560f6b10053fd8dc6c5365a8b53003a029725d  ./logs/final-r
 030b36b5063c8aff0187485f30f1333694d14fb915e7b241106c7478b5101236  ./logs/final-run.settings.v2.log
 ce5ec9a192b5e0f666b519a3b9877f5e668666bd588078685f7687667cd0196a  ./logs/final-run.settings.v3.log
 6259f84b7e2e7fe7f88b2e9513ecaac4822e56e1e4ae63cbba2e0805d525f65f  ./logs/final-run.speaker.log
+f86a7e709c40d21daba715a57424718d3f78abe61904661de33843b82b5d548f  ./payload/SHA256SUMS.payload.txt
+f905a7e16699a4789dfa6542ee053d41486edec14d498d8b6c70733bbbbc76b1  ./payload/boot.img.iphone143.spoof.disabled
+dad1fc5ce89d0ad3f538099511dea7a5b5e7de571326d4ad0b286b8329a64fb6  ./payload/run-payload.battmgr.a9.bin
+dad1fc5ce89d0ad3f538099511dea7a5b5e7de571326d4ad0b286b8329a64fb6  ./payload/run-payload.battmgr.bin
+a5805564d99892e9e6c41373e19b733b04e56ba2402d70d560518844ecb31038  ./payload/run-payload.display.final.bin
+8b98509ed923ab07411d51729bf03f7c63e0dc49dfbee6994ea562ba0773998b  ./payload/run-payload.display.final.gpu.bin
 6c8b7b1fa63662af018348733866d4cbae9295187dc18845ce9daa4bf1b969a1  ./scripts/_organize.py
 fbbceacd5d11c5c05a27120635088fd207360910fbfbfb1429f56e210146eabf  ./scripts/_ppm_analysis2.sh
 2effe227aefb8c821136ed4195d6a3430a2816a2d2305fdd036ddd11a13e4771  ./scripts/_ppm_analyze.sh
